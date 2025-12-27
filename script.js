@@ -16,7 +16,7 @@ cross.addEventListener("click", () => {
   hamburger.style.display = "flex";
 });
 function handleScreen() {
-  if (window.innerWidth > 767.98) {
+  if (window.innerWidth > 710) {
     // Desktop view
     hidden.classList.remove("show");
     hamburger.style.display = "none";

@@ -134,8 +134,9 @@ nav button {
  }
 
 .section {
+  margin-left: 50px;
   align-items: center;
-  top: 100px;
+  top: 150px;
   position: absolute;
   width: 100%;
   max-width: 1440px;
@@ -192,7 +193,6 @@ nav button {
 
 @media (max-width:900px){
   .section{
-    margin-top: 100px;
     flex-direction: column;
     text-align: center;
   }
