@@ -1,0 +1,364 @@
+@import url("https://fonts.googleapis.com/css2?family=Acme&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dela+Gothic+One&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inconsolata:wght@200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+  list-style: none;
+  text-decoration: none;
+}
+
+
+.body{
+  width: 100%;
+  max-width: 100vw;
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.bgimage {
+  /* height: 810px; */
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-wrap: nowrap;
+  position: relative;
+  max-width: 100vw;
+  background-image: url("images/chimpzbg.png");
+}
+body .bgimage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+body button {
+  font-family: "Dela Gothic One";
+  cursor: pointer;
+}
+
+.hamburger {
+  display: none;
+  z-index: 19991; 
+  font-size: 29px;
+  cursor: pointer;
+  margin-right: 30px;
+}
+.cross{
+    display: none;
+  z-index: 19991; 
+  font-size: 29px;
+  cursor: pointer;
+  margin-right: 30px;
+
+}
+
+nav {
+  background: linear-gradient(to right ,#000000,#00000000)    ;
+  font-family: "Fira Sans", sans-serif;
+  height: 100px;
+  width: 100%;  
+  max-width: 1440px; 
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+nav ul {
+  margin-right: 20px;
+  font-weight: 400;
+  font-size: clamp(13px ,1vw,16px);
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  height: 32px;
+  width: auto;
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+ul li {
+  cursor: pointer;
+  opacity: 70%;
+}
+
+ul li:hover {
+  opacity: 1;
+}
+
+.navcontent {
+    white-space: nowrap;
+  width: 100%;
+  max-width: 508px;
+  display: flex;
+  height: 24px;
+  gap: 46px;
+}
+.navLinks {
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+}
+
+nav button {
+  height: 48px;
+  width: 144px;
+  border: none;
+  border-radius: 34px;
+  background: #ffc20a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Dela Gothic One;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+ nav button:hover{
+  scale: 1.05;
+ }
+
+.section {
+  align-items: center;
+  top: 100px;
+  position: absolute;
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+}
+.text {
+  backdrop-filter: blur(6px);
+}
+
+.heading {
+  /* padding: 20px; */
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: clamp(14px, 2vw, 16px);
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+.green {
+  color: #3b945e;
+}
+.title {
+  font-family: "Exo 2", sans-serif;
+  padding-top: 10px ;
+  display: flex;
+  flex-direction: column;
+  gap:15px
+}
+.title .para1 {
+  max-width: 604px;
+  font-family: Exo 2;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: clamp(40px, 4vw, 64px);
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.title .para2 {
+  font-family: "Exo 2";
+  max-width: 631px;
+  opacity: 80%;
+  font-family: Fira Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: clamp(13px, 1.5vw, 16px);
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+
+.image svg{
+  max-width: 100%;
+  height: auto  ;
+}
+
+@media (max-width:900px){
+  .section{
+    margin-top: 100px;
+    flex-direction: column;
+    text-align: center;
+  }
+  nav ul{
+    gap: 20px;
+  }
+  .navcontent{
+    gap: 15px;
+  }
+}
+
+
+@media (max-width:710px){
+  nav{
+    justify-content: space-between;
+  }
+  .hamburger{
+    display: flex;
+  }
+
+  nav ul{
+
+    position: absolute;
+    top: 0;
+    left: -200%;
+    background: #3b945e;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 150ms linear;
+  }
+  .navcontent{
+    margin-top: 100px;
+    text-align: center  ;
+    cursor: pointer;
+    top: 10%;
+    font-weight: 700;
+    font-size: 40px;
+    align-items: center ;
+    position: fixed;
+    gap: 60px ;
+    flex-direction: column;
+  }
+  .navLinks{
+    font-size: 3rem;
+    position: fixed;
+    bottom: 20%;
+  }
+  .navLinks a svg{
+    height: 50px;
+    width: 50px;  
+  }
+
+  .show{
+    left: 0;
+  }
+  nav button{
+    margin-top: 300px;
+  }
+
+ .bgimage{
+  height: 100vh;
+ }  
+
+
+}
+
+@media (max-width:410px) {
+  
+}
+
+
+/* 
+
+
+
+@media (max-width: 1200px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+  }
+  nav {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+  }
+  nav ul {
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+  }
+
+  .bgimage {
+    min-height: 100%;
+
+    min-width: 100vw;
+  }
+  .text {
+    white-space: nowrap;
+    top: 15%;
+    left: 15%;
+  }
+  .para1 {
+    white-space: wrap;
+    display: flex;
+    max-width: 400px;
+  }
+  .para2 {
+    white-space: wrap;
+    min-width: 400px;
+  }
+  .image {
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    left: 15%;
+    top: 45%;
+  }
+}
+@media (max-width: 767px) {
+  nav {
+    width: 100vw;
+    height: 100px;
+    display: flex;
+    align-items: center;
+  }
+  nav ul {
+    display: none;
+  }
+  .bgimage {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-size: cover;
+  }
+
+  .hamburger {
+    display: flex;
+    position: absolute;
+  }
+  .text {
+    height: 400px;
+    width: 100vw;
+    left: 20px;
+  }
+  .text .heading {
+    display: flex;
+    justify-content: center;
+  }
+  .text .para1 {
+    display: flex;
+    justify-content: center;
+    white-space: wrap;
+  }
+  .text .para2 {
+    height: 80px;
+    min-width: 200px;
+    white-space: wrap;
+  }
+
+  .image {
+    height: 400px;
+    width: 400px;
+  }
+} */
