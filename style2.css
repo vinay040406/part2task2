@@ -19,7 +19,6 @@
 }
 
 .bgimage {
-  /* height: 810px; */
   height: 100vh;
   background-size: cover;
   background-repeat: no-repeat;
@@ -61,7 +60,7 @@ nav {
   background: linear-gradient(to right ,#000000,#00000000)    ;
   font-family: "Fira Sans", sans-serif;
   height: 100px;
-  width: 100%;  
+  width: 90%;  
   max-width: 1440px; 
   position: fixed;
   top: 0;
@@ -134,11 +133,11 @@ nav button {
  }
 
 .section {
-  margin-left: 50px;
+  /* margin-left: 100px; */
   align-items: center;
-  top: 150px;
+  top: 250px;
   position: absolute;
-  width: 100%;
+  width: 90%;
   max-width: 1440px;
   display: flex;
 }
@@ -195,6 +194,7 @@ nav button {
   .section{
     flex-direction: column;
     text-align: center;
+    top: 180px;
   }
   nav ul{
     gap: 20px;
